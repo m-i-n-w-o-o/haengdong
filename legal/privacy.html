@@ -1,0 +1,318 @@
+<!doctype html>
+<!--
+  행동 (행복한 동행) — 개인정보처리방침 초안 v1.0 (2026-12-24 작성 · 정식 출시용)
+  [남은 자리표시자] 이솝 유민우 173-03-02817 경기도 수원시 권선구 호매실로 165번길 70, 1513동 404호 [LOCATION_REPORT_NO] 유민우 [EFFECTIVE_DATE]
+  [확정 반영] 문의 이메일: nemb_ryu@naver.com
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF8F2">
+<meta name="description" content="행동(행복한 동행) 개인정보처리방침 — 수집 항목, 위치정보 처리, 보관·파기, 이용자 권리, 계정 및 데이터 삭제 안내.">
+<title>개인정보처리방침 · 행동 (행복한 동행)</title>
+<style>
+:root{
+  --bg:#FAF8F2; --card:#FFFFFF; --line:#E5E1D6; --line-soft:#EEEBE1;
+  --ink:#262B21; --sub:#565D4F; --muted:#8B9083;
+  --olive:#4A5D3B; --olive-dark:#33422A; --olive-soft:#EDF1E4;
+  --terra:#C96F4A; --terra-dark:#9C5132; --terra-soft:#FBEEE6;
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-size:15px;line-height:1.72;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{width:100%;max-width:760px;margin:0 auto;padding:0 18px}
+.top{position:sticky;top:0;z-index:10;background:rgba(250,248,242,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:58px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.brand{display:flex;align-items:center;gap:7px;text-decoration:none;color:var(--olive-dark)}
+.brand svg{flex:none}
+.brand-name{font-size:19px;font-weight:800;letter-spacing:.02em;line-height:1.2}
+.brand-sub{font-size:11px;font-weight:700;color:var(--terra-dark);margin-top:4px}
+.nav{display:flex;gap:6px;flex-wrap:wrap}
+.nav a{display:inline-block;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--sub);text-decoration:none;font-size:12.5px;font-weight:700;line-height:1.5}
+.nav a[aria-current="page"]{background:var(--olive);border-color:var(--olive);color:#fff}
+.hero{margin:20px 0 14px;padding:24px 22px;background:var(--card);border:1px solid var(--line);border-radius:24px}
+.hero h1{margin:0;font-size:23px;line-height:1.35;letter-spacing:-.02em;color:var(--olive-dark)}
+.hero p{margin:8px 0 0;color:var(--sub);font-size:13.5px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.meta span{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--olive-soft);color:var(--olive-dark);font-size:11.5px;font-weight:700}
+.meta span.terra{background:var(--terra-soft);color:var(--terra-dark)}
+section.card{margin:12px 0;padding:20px 20px 18px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius)}
+section.card h2{margin:0 0 10px;font-size:16.5px;line-height:1.45;color:var(--olive-dark);letter-spacing:-.01em;display:flex;gap:8px;align-items:baseline}
+section.card h2 .num{font-size:12px;font-weight:800;color:var(--terra);letter-spacing:.04em;flex:none}
+section.card h3{margin:16px 0 6px;font-size:14px;color:var(--ink)}
+p{margin:8px 0}
+ul,ol{margin:8px 0;padding-left:20px}
+li{margin:4px 0}
+a{color:var(--olive);text-decoration:underline;text-underline-offset:3px}
+.lead{color:var(--sub)}
+.small{font-size:12.5px;color:var(--muted)}
+.note{margin:12px 0 0;padding:12px 14px;border-radius:14px;background:var(--olive-soft);color:var(--olive-dark);font-size:13px;line-height:1.65}
+.note.warn{background:var(--terra-soft);color:var(--terra-dark)}
+.note strong{font-weight:800}
+.tbl-wrap{margin:10px 0 4px;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:13px;line-height:1.6}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line-soft);text-align:left;vertical-align:top}
+th{background:#F5F3EC;color:var(--olive-dark);font-weight:800;font-size:12px;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td b{font-weight:700}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:10px 0 0}
+.kv div{padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:#FFFDF8}
+.kv dt{font-size:11.5px;color:var(--muted);font-weight:700}
+.kv dd{margin:2px 0 0;font-weight:700;color:var(--ink);font-size:14px;word-break:break-word}
+.foot{margin:26px 0 40px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.7}
+.foot a{color:var(--sub)}
+.foot .fnav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:6px;font-weight:700}
+@media (max-width:420px){.hero{padding:20px 16px}section.card{padding:18px 15px 16px}.hero h1{font-size:21px}}
+@media print{.top{position:static}body{background:#fff}section.card,.hero{border-color:#ddd;break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="support.html" aria-label="행동 고객지원">
+      <svg viewBox="0 0 48 28" width="40" height="24" aria-hidden="true" fill="none" stroke="#4A5D3B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="18" r="7"/><circle cx="37" cy="18" r="7"/>
+        <path d="M11 18 L20 7 L30 7 L37 18 M20 7 L25 18 L11 18 M30 7 L25 18"/>
+        <path d="M30 7 L33 3" stroke="#C96F4A"/>
+      </svg>
+      <span class="brand-name">행동</span>
+      <span class="brand-sub">행복한 동행</span>
+    </a>
+    <nav class="nav" aria-label="법적 문서">
+      <a href="privacy.html" aria-current="page">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="support.html">고객지원</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>개인정보처리방침</h1>
+    <p>행동(행복한 동행)은 이용자의 위치정보와 운동 기록을 소중히 다룹니다. 어떤 정보를 왜 모으고, 어떻게 지키고, 언제 파기하는지 투명하게 안내합니다.</p>
+    <div class="meta">
+      <span>시행일 [EFFECTIVE_DATE]</span>
+      <span>공고일 2026. 12. 24</span>
+      <span class="terra">정식 출시용 v1.0</span>
+    </div>
+  </section>
+
+  <section class="card" id="operator">
+    <h2><span class="num">01</span>운영자 정보</h2>
+    <div class="kv">
+      <div><dt>서비스명</dt><dd>행동 (행복한 동행)</dd></div>
+      <div><dt>운영자</dt><dd>이솝</dd></div>
+      <div><dt>대표자</dt><dd>유민우</dd></div>
+      <div><dt>사업자등록번호</dt><dd>173-03-02817</dd></div>
+      <div><dt>주소</dt><dd>경기도 수원시 권선구 호매실로 165번길 70, 1513동 404호</dd></div>
+      <div><dt>문의 이메일</dt><dd><a href="mailto:nemb_ryu@naver.com">nemb_ryu@naver.com</a></dd></div>
+      <div><dt>위치기반서비스사업 신고번호</dt><dd>[LOCATION_REPORT_NO]</dd></div>
+    </div>
+  </section>
+
+  <section class="card" id="article-1">
+    <h2><span class="num">02</span>총칙</h2>
+    <p>이 개인정보처리방침은 「개인정보 보호법」, 「위치정보의 보호 및 이용 등에 관한 법률」(이하 “위치정보법”), 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 등 관련 법령에 따라 행동(이하 “서비스”)이 이용자의 개인정보를 어떻게 수집·이용·보관·파기하는지 안내합니다.</p>
+    <p>이 방침은 정식 출시(v1.0) 기준입니다. 2단계 실서버 전환 등으로 내용이 바뀌면 시행 7일 전(중요한 변경은 30일 전)에 앱 공지와 이 페이지로 알려 드립니다.</p>
+  </section>
+
+  <section class="card" id="article-2">
+    <h2><span class="num">03</span>수집하는 개인정보 항목과 수집 방법</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>구분</th><th>수집 항목</th><th>수집 시점 · 방법</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><b>계정·프로필</b></td>
+            <td>이메일 주소, 닉네임, 프로필 사진(선택), 소셜 로그인 식별자(Apple·카카오·네이버·Google 중 이용자가 선택한 수단), 동호회 소속·가입 승인 상태, 동호회 내 칭호(회장·부회장·총무·정회원·일반회원)</td>
+            <td>회원가입·로그인, 동호회 가입 신청·승인 시 이용자가 직접 입력하거나 로그인 제공자로부터 제공받아 수집</td>
+          </tr>
+          <tr>
+            <td><b>위치정보</b></td>
+            <td>현재 위치(정밀 위치 포함), 주행 중 백그라운드 위치, 주행 경로 좌표·이동 거리·고도·속도</td>
+            <td>주행 기록을 시작할 때 위치 권한에 동의한 뒤 자동 수집. 앱이 백그라운드이거나 화면이 꺼져 있어도 주행 중에는 수집하며, 주행을 끝내면 즉시 중단</td>
+          </tr>
+          <tr>
+            <td><b>운동 기록</b></td>
+            <td>종목(자전거·조깅·걷기), 거리, 소요시간, 일자, 상승고도, 칼로리, 급상승 구간, 주행 장소, 인증 방식(GPS·사진·수동), 타 앱 완료 캡처에서 판독한 거리·시간·일자</td>
+            <td>주행 종료, 사진 인증, 수동 구간 입력 시 저장</td>
+          </tr>
+          <tr>
+            <td><b>사진·이미지</b></td>
+            <td>앨범 피드 사진, 라운지 채팅 첨부 사진, 타 내비게이션 완료 캡처, 기부 이체 확인증(영수증) 이미지</td>
+            <td>이용자가 직접 촬영·선택·업로드</td>
+          </tr>
+          <tr>
+            <td><b>기부·정산 정보</b></td>
+            <td>기부처 계좌 정보(은행·계좌번호·예금주 — 동호회장이 등록), 입금자명(실명), 입금 금액·일시, 영수증에서 판독한 거래 정보, 영수증 중복 확인용 해시값</td>
+            <td>동호회장의 계좌 등록, 회원의 영수증 업로드·정산 시 수집</td>
+          </tr>
+          <tr>
+            <td><b>커뮤니티 활동</b></td>
+            <td>라운지 메시지·멘션·첨부 사진, 앨범 게시물·댓글·따봉·조회수, 동행 일정 참석 여부, 알림함 내용</td>
+            <td>서비스 이용 중 이용자가 직접 작성·표시</td>
+          </tr>
+          <tr>
+            <td><b>기기·설정 정보</b></td>
+            <td>운영체제·앱 버전, 푸시 알림 토큰(알림을 켠 경우), 글자 크기·알림·300m 가리기 설정</td>
+            <td>앱 설치·실행, 설정 변경 시 자동 수집</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note"><strong>수집하지 않는 정보</strong> — 주민등록번호, 결제 수단 정보(앱 안에는 결제 기능이 없습니다), 계좌 비밀번호·공동인증서, 주소록·통화 기록, 건강 앱 데이터. 위치정보와 사진은 기기 권한을 허용한 경우에만 수집합니다.</div>
+  </section>
+
+  <section class="card" id="article-3">
+    <h2><span class="num">04</span>개인정보의 수집·이용 목적</h2>
+    <ul>
+      <li>회원 식별·로그인, 동호회 가입 신청·승인·칭호 관리</li>
+      <li>GPS 주행 기록 측정과 시각화(기록·랭킹·차트), 급상승 구간 점검</li>
+      <li>주행 거리에 따른 기부금 환산·월간 정산·이체 확인증 대조, 투명 기부 내역 공개</li>
+      <li>라운지 채팅·앨범 피드·동행 일정·알림 등 커뮤니티 기능 제공</li>
+      <li>현재 위치 기반 날씨·미세먼지 안내</li>
+      <li>동일 캡처·중복 영수증·허위 기록 등 부정 이용 방지</li>
+      <li>문의 대응, 오류 분석, 서비스 개선</li>
+    </ul>
+    <p class="small">이용 목적이 바뀌면 관련 법령에 따라 필요한 절차(사전 고지·동의)를 거칩니다.</p>
+  </section>
+
+  <section class="card" id="location">
+    <h2><span class="num">05</span>위치정보의 처리</h2>
+    <h3>수집 방식과 범위</h3>
+    <ul>
+      <li><b>주행 기록</b> — 주행을 시작할 때만 위치 권한을 요청합니다. ‘항상’ 권한(백그라운드 위치)을 허용하면 화면을 꺼도 주행 거리와 경로를 이어서 기록하며, ‘주행 종료’를 누르면 위치 수집을 즉시 멈춥니다.</li>
+      <li><b>날씨 배지</b> — 현재 위치 좌표를 날씨·미세먼지 조회에 사용하며, 계정 정보는 함께 전송하지 않습니다.</li>
+    </ul>
+    <h3>위치정보 보호 조치</h3>
+    <ul>
+      <li><b>출발·도착지 반경 300m 자동 마스킹</b> — 기록·게시판·라운지·앨범에 공유되는 경로와 장소는 출발·도착 지점 반경 300m를 가려 표시합니다.</li>
+      <li><b>집·회사 위치 가리기(300m)</b> — ☰ 마이메뉴에서 언제든 켜고 끌 수 있습니다.</li>
+      <li><b>열람 제한</b> — 영수증 원본·실명·개인 계좌는 동호회장(및 총무)만 열람하며, 다른 회원에게는 닉네임·입금 상태·금액만 공개합니다.</li>
+    </ul>
+    <h3>보유 기간과 파기</h3>
+    <ul>
+      <li>주행 경로 등 개인위치정보는 수집·이용 목적을 달성하면(주행 종료 또는 회원 탈퇴·삭제 요청 시) 지체 없이 파기합니다.</li>
+      <li>다만 위치정보법 제16조 제2항에 따라 <b>위치정보의 수집·이용·제공사실 확인자료</b>(수집 요청인·일시·방법, 이용·제공 일시·방법)를 위치정보시스템에 자동 기록하여 <b>6개월간</b> 보관한 뒤 파기합니다. 이 자료에는 위치 좌표 자체가 포함되지 않습니다.</li>
+    </ul>
+    <h3>제3자 제공</h3>
+    <ul>
+      <li>개인위치정보를 제3자에게 제공하지 않습니다. 회원이 지정한 제3자에게 제공하는 서비스도 현재 운영하지 않습니다.</li>
+      <li>현재 위치 기반 날씨·미세먼지 표시를 위해 좌표를 기상 데이터 제공자(Open-Meteo)에 전송해 조회하며, 이때 계정 식별 정보는 전송하지 않습니다.</li>
+      <li>법원의 영장 등 법령에 따른 적법한 절차로 수사기관이 요청하는 경우는 예외로 합니다.</li>
+    </ul>
+    <h3>동의 철회 방법</h3>
+    <p>기기 설정의 위치 권한을 끄거나 ☰ 마이메뉴 → 「위치정보 동의 안내」에서 언제든 동의를 철회할 수 있습니다. 철회하면 주행 기록·날씨 배지 기능만 제한되고 나머지 기능은 그대로 이용할 수 있습니다.</p>
+  </section>
+
+  <section class="card" id="article-5">
+    <h2><span class="num">06</span>개인정보의 보유 및 이용 기간, 파기</h2>
+    <ul>
+      <li><b>원칙</b> — 회원 탈퇴 또는 삭제 요청 시 지체 없이, 늦어도 30일 이내에 파기합니다.</li>
+      <li><b>탈퇴 시 처리</b> — 닉네임·실명·이메일·프로필 사진·위치·주행 기록·첨부 사진·채팅·앨범 등 개인을 식별하거나 개인에게 속한 데이터는 파기하거나 “탈퇴한 회원”으로 익명화합니다.</li>
+      <li><b>파기 방법</b> — 전자적 파일은 복구·재생이 불가능한 방법으로 영구 삭제하고, 종이 문서는 분쇄합니다.</li>
+    </ul>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>법령상 보관 정보</th><th>근거</th><th>보관 기간</th></tr></thead>
+        <tbody>
+          <tr><td>기부금 영수증·입금 확인 기록(실명, 금액, 일시)</td><td>「소득세법」 등 관계 법령</td><td>5년</td></tr>
+          <tr><td>위치정보 수집·이용·제공사실 확인자료</td><td>위치정보법 제16조 제2항</td><td>6개월</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">법령상 보관하는 정보도 닉네임·이메일 등 식별 정보와 분리하거나 익명화해 보관하며, 기간이 끝나면 지체 없이 파기합니다.</p>
+  </section>
+
+  <section class="card" id="article-6">
+    <h2><span class="num">07</span>개인정보의 제3자 제공 및 처리 위탁</h2>
+    <p><b>제3자 제공</b> — 원칙적으로 개인정보를 제3자에게 제공하지 않습니다. 다만 동호회 안에서는 투명한 정산을 위해 닉네임·입금 상태·금액만 공개되며, 실명·개인 계좌·영수증 원본은 동호회장(및 총무)만 열람합니다.</p>
+    <p><b>처리 위탁</b> — 서비스 제공에 필요한 범위에서 아래와 같이 업무를 위탁합니다. 위탁 계약에 개인정보 보호 의무를 명시하고 관리·감독합니다.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>수탁사</th><th>위탁 업무</th><th>위탁 항목</th><th>보유 기간</th></tr></thead>
+        <tbody>
+          <tr><td>Supabase Inc.</td><td>2단계 실서버의 데이터베이스·인증·파일 저장</td><td>회원 정보, 운동 기록, 사진, 커뮤니티 내용 등 서비스 데이터</td><td>회원 탈퇴 또는 위탁 계약 종료 시까지</td></tr>
+          <tr><td>Expo (650 Industries, Inc.)</td><td>앱 업데이트(OTA) 배포, 푸시 발송 대행</td><td>앱 버전·기기 정보, 푸시 토큰</td><td>위탁 업무 수행 기간</td></tr>
+          <tr><td>Apple(APNs) · Google(FCM)</td><td>푸시 알림 전달</td><td>푸시 토큰, 알림 내용</td><td>전달 완료 시까지</td></tr>
+          <tr><td>Open-Meteo</td><td>현재 위치 기반 날씨·대기질 조회</td><td>현재 위치 좌표(계정 정보 없음)</td><td>조회 요청 처리 시까지</td></tr>
+          <tr><td>소셜 로그인 제공자(Apple·카카오·네이버·Google 중 이용자가 선택)</td><td>로그인 인증</td><td>이메일·계정 식별자</td><td>로그인 연동 기간</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><b>국외 이전</b> — 2단계 실서버는 국내(서울) 리전을 우선 사용합니다. 클라우드 사업자의 특성상 국외에서 처리·보관이 필요한 경우에는 이전받는 자·국가·항목·시점·방법·거부 방법을 사전에 고지하고 동의를 받습니다.</p>
+  </section>
+
+  <section class="card" id="article-7">
+    <h2><span class="num">08</span>이용자의 권리와 행사 방법</h2>
+    <p>이용자는 언제든지 자신의 개인정보에 대해 열람·정정·삭제·처리 정지를 요구하거나 동의를 철회할 수 있습니다.</p>
+    <ul>
+      <li><b>앱에서</b> — ☰ 마이메뉴 → 프로필·닉네임 변경 / 내 설정 → 알림·글자 크기 / 「집·회사 위치 가리기(300m)」 / 「계정 · 탈퇴(익명화)」</li>
+      <li><b>계정 및 데이터 삭제</b> — 앱에서 직접 탈퇴하거나, <a href="support.html">고객지원 페이지</a>의 방법으로 이메일(<a href="mailto:nemb_ryu@naver.com">nemb_ryu@naver.com</a>) 요청</li>
+      <li><b>대리인</b> — 법정대리인 등 대리인을 통해 요청할 수 있으며, 이 경우 본인 확인 서류를 요청할 수 있습니다.</li>
+      <li><b>처리 기한</b> — 권리 행사는 무료이며, 요청을 받은 날부터 10일 이내에 처리 결과를 알려 드립니다.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="article-8">
+    <h2><span class="num">09</span>안전성 확보 조치</h2>
+    <ul>
+      <li><b>관리적 조치</b> — 개인정보를 취급하는 담당자 최소화, 정기 점검, 내부 관리계획 수립</li>
+      <li><b>기술적 조치</b> — 전송 구간 암호화(HTTPS/TLS), 비밀번호를 저장하지 않는 소셜 로그인, 서버 데이터베이스의 행 수준 접근 제어(RLS)로 본인·동호회원·동호회장 권한 분리, 영수증·사진 저장소 비공개 및 임시 서명 주소 제공, 접근 권한 최소화</li>
+      <li><b>물리적 조치</b> — 클라우드 사업자의 데이터센터 보안 정책에 따름</li>
+    </ul>
+  </section>
+
+  <section class="card" id="article-9">
+    <h2><span class="num">10</span>만 14세 미만 아동의 개인정보</h2>
+    <p>서비스는 만 14세 이상을 대상으로 하며, 만 14세 미만 아동의 회원가입과 개인위치정보 수집을 받지 않습니다. 만 14세 미만으로 확인되면 이용을 즉시 중지하고 계정과 데이터를 파기합니다.</p>
+  </section>
+
+  <section class="card" id="article-10">
+    <h2><span class="num">11</span>자동 수집 장치(쿠키 등)</h2>
+    <ul>
+      <li>모바일 앱은 쿠키 대신 기기 저장소에 설정값(글자 크기, 알림 설정, 300m 가림 설정 등)을 저장합니다. 웹 미리보기 페이지는 브라우저 저장소를 사용합니다.</li>
+      <li>현재 광고·분석을 위한 행태정보 수집 도구를 사용하지 않습니다. 추후 도입하면 사전에 고지하고 동의를 받습니다.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="article-11">
+    <h2><span class="num">12</span>개인정보 보호책임자 및 문의</h2>
+    <div class="kv">
+      <div><dt>개인정보 보호책임자</dt><dd>유민우</dd></div>
+      <div><dt>위치정보 관리 책임자</dt><dd>유민우</dd></div>
+      <div><dt>문의 이메일</dt><dd><a href="mailto:nemb_ryu@naver.com">nemb_ryu@naver.com</a></dd></div>
+    </div>
+    <p class="small">문의를 받은 날부터 10일 이내에 답변드립니다.</p>
+    <h3>권익 침해 구제 기관</h3>
+    <ul>
+      <li>개인정보침해신고센터 — 국번 없이 118 · <a href="https://privacy.korea.kr" rel="noopener">privacy.korea.kr</a></li>
+      <li>개인정보분쟁조정위원회 — 1833-6972 · <a href="https://www.kopico.go.kr" rel="noopener">kopico.go.kr</a></li>
+      <li>대검찰청 사이버수사과 — 1301 · 경찰청 사이버수사국 — 182</li>
+    </ul>
+  </section>
+
+  <section class="card" id="article-12">
+    <h2><span class="num">13</span>고지의 의무</h2>
+    <p>이 방침의 내용을 추가·삭제·수정할 때는 시행 7일 전에, 수집 항목·이용 목적·제3자 제공 등 중요한 변경은 시행 30일 전에 앱 공지사항과 이 페이지에서 알려 드립니다. 이전 버전의 방침은 요청 시 제공합니다.</p>
+  </section>
+
+  <section class="card" id="article-13">
+    <h2><span class="num">14</span>시행일</h2>
+    <p>이 개인정보처리방침은 <b>[EFFECTIVE_DATE]</b>부터 시행합니다.</p>
+  </section>
+
+  <footer class="foot">
+    <div class="fnav">
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="support.html">고객지원 · 계정 및 데이터 삭제</a>
+    </div>
+    행동 (행복한 동행) · 운영자 이솝 · 문의 <a href="mailto:nemb_ryu@naver.com">nemb_ryu@naver.com</a><br>
+    개인정보처리방침 v1.0 · 공고일 2026. 12. 24 · 시행일 [EFFECTIVE_DATE]
+  </footer>
+</main>
+</body>
+</html>
